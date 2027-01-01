@@ -1,0 +1,36 @@
+# NOTICE / BİLDİRİM
+
+**Uncharted PC portu / Uncharted PC port:** SuperMedo ve katkıda bulunanlar / SuperMedo and contributors
+https://github.com/Supermedo/uncharted_pc
+
+**Türkçe arayüz / Turkish interface:** Copyright (C) 2026 ibomen111
+https://github.com/ibomen111/uncharted_pc
+
+## Türkçe
+
+Bu sürüm, SuperMedo'nun uncharted_pc 0.3.17 sürümünden değiştirilmiştir; resmî sürüm değildir.
+ibomen111 tarafından 25 Aralık 2026'da yapılan değişiklikler: Türkçe arayüz çevirisi, arayüz yazılarının
+büyük harfle gösterilmesi, Marcellus yazı tipi ve oyun adlarının Türkçe gösterimi.
+
+Değiştirilen dosyalar: `launcher/uncharted_launcher.py`, `launcher/uncharted_art.py`,
+`launcher/uncharted_i18n.py`, `launcher/uncharted_i18n_extra.py`.
+
+Bu değişiklikler, özgün proje gibi GNU GPL sürüm 2 veya (tercihinize göre) sonraki bir sürümü altında,
+HİÇBİR GARANTİ OLMADAN dağıtılır. Lisansın tam metni `LICENSE` dosyasındadır.
+
+## English
+
+This version is modified from SuperMedo's uncharted_pc 0.3.17 and is not an official release.
+Changes made by ibomen111 on 25 December 2026: Turkish interface translation, interface texts shown in
+capitals, the Marcellus font and Turkish display of the game titles.
+
+Changed files: `launcher/uncharted_launcher.py`, `launcher/uncharted_art.py`,
+`launcher/uncharted_i18n.py`, `launcher/uncharted_i18n_extra.py`.
+
+These changes are distributed, like the original project, under the GNU GPL version 2 or (at your option)
+any later version, WITHOUT ANY WARRANTY. The full license text is in the `LICENSE` file.
+
+## Yazı tipi / Font
+
+Marcellus: Copyright (c) 2012 Brian J. Bonislawsky DBA Astigmatic (AOETI), SIL Open Font License 1.1
+(`launcher/fonts/Marcellus-OFL.txt`).
